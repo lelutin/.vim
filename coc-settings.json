@@ -1,9 +1,12 @@
 {
   "languageserver": {
     "puppet": {
-      "command": "ruby",
+      "cwd": "$HOME/.local/openvox-editor-services/",
+      "command": "bundle",
       "args": [
-        "/home/gabster/.local/lib/vimspector/gadgets/linux/puppet-editor-services/puppet-languageserver",
+        "exec",
+        "ruby",
+        "openvox-languageserver",
         "--stdio",
         "--puppet-settings=--modulepath,~/dev/puppet"
       ],
