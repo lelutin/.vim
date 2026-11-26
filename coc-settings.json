@@ -58,5 +58,6 @@
     "vim": "vintstyle"
   },
   "explorer.width": 30,
-  "explorer.icon.enableNerdfont": true
+  "explorer.icon.enableNerdfont": true,
+  "outline.sortBy": "position"
 }
