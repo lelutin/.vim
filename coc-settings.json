@@ -7,8 +7,7 @@
         "exec",
         "ruby",
         "openvox-languageserver",
-        "--stdio",
-        "--puppet-settings=--modulepath,~/dev/puppet"
+        "--stdio"
       ],
       "filetypes": [
         "puppet",
